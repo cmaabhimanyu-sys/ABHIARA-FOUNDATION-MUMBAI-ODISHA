@@ -257,9 +257,9 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {location !== "/" && location !== "/impact-gallery" && (
-        <ImpactRibbon compact />
-      )}
+      {location !== "/" &&
+        location !== "/impact-gallery" &&
+        !donationActive && <ImpactRibbon compact />}
 
       <AnimatePresence>
         {mobileOpen && (

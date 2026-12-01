@@ -19,8 +19,8 @@ const sections: PolicySection[] = [
     heading: { en: "Official payment channels", od: "ଅଧିକୃତ ଦାନ ମାଧ୍ୟମ" },
     paragraphs: [
       {
-        en: "Donate only through our official website, the Foundation bank account or the authorised UPI QR shown on our donation page. Website donations are one-time only. We never ask supporters to send programme funds to a personal account.",
-        od: "ଦୟାକରି ଆମ ଅଧିକୃତ ୱେବସାଇଟ, ଫାଉଣ୍ଡେସନର ବ୍ୟାଙ୍କ ଖାତା କିମ୍ବା ଦାନ ପୃଷ୍ଠାରେ ଥିବା ଅଧିକୃତ UPI QR ମାଧ୍ୟମରେ ମାତ୍ର ଦାନ କରନ୍ତୁ। ୱେବସାଇଟ ମାଧ୍ୟମରେ ଦାନ କେବଳ ଥରେ କରାଯାଏ। କାର୍ଯ୍ୟକ୍ରମ ପାଇଁ ଧନ କୌଣସି ବ୍ୟକ୍ତିଗତ ଖାତାକୁ ପଠାଇବାକୁ ଆମେ କହୁ ନାହୁଁ।",
+        en: "Donate using only the authorised HDFC QR and UPI ID shown on our donation page. Before approving a payment in your banking app, verify the recipient is ABHIARA FOUNDATION. The website does not offer online checkout or set up automatic debits. We never ask supporters to send programme funds to a personal account. Email your transaction reference and intended cause so we can record your instructions; a website cause selection alone does not tag a QR payment.",
+        od: "ଦାନ ପୃଷ୍ଠାରେ ଥିବା ଅଧିକୃତ HDFC QR ଓ UPI ID ମାତ୍ର ବ୍ୟବହାର କରି ଦାନ କରନ୍ତୁ। ବ୍ୟାଙ୍କିଙ୍ଗ ଆପ୍‌ରେ ପେମେଣ୍ଟ ଅନୁମୋଦନ ପୂର୍ବରୁ ପ୍ରାପ୍ତକର୍ତ୍ତା ABHIARA FOUNDATION ବୋଲି ଯାଞ୍ଚ କରନ୍ତୁ। ୱେବସାଇଟରେ ଅନଲାଇନ ଚେକଆଉଟ ବା ସ୍ୱୟଂଚାଳିତ ରାଶି କଟିବା ବ୍ୟବସ୍ଥା ନାହିଁ। କାର୍ଯ୍ୟକ୍ରମର ଧନ ବ୍ୟକ୍ତିଗତ ଖାତାକୁ ପଠାଇବାକୁ ଆମେ କହୁ ନାହୁଁ। ଆପଣଙ୍କ ନିର୍ଦ୍ଦେଶ ରେକର୍ଡ କରିବା ପାଇଁ ଲେନଦେନ ରେଫରେନ୍ସ ଓ ଉଦ୍ଦିଷ୍ଟ କାରଣ ଇମେଲ କରନ୍ତୁ; କେବଳ ୱେବସାଇଟରେ କାରଣ ବାଛିଲେ QR ପେମେଣ୍ଟ ସେହି କାରଣରେ ରେକର୍ଡ ହୁଏ ନାହିଁ।",
       },
       {
         en: "We do not accept foreign contributions at present. If we receive a payment we cannot lawfully accept, we will address it in accordance with applicable law.",
@@ -70,8 +70,8 @@ const sections: PolicySection[] = [
         od: "ଆମର 12AB ଓ 80G ଆବେଦନ ବିଚାରାଧୀନ ଅଛି। 80G ଅନୁମୋଦନ ନଥିବା ସମୟରେ କରାଯାଇଥିବା ଦାନ 80G କର ରିହାତି ପାଇଁ ଯୋଗ୍ୟ ନୁହେଁ।",
       },
       {
-        en: "To request a Donation Acknowledgement, email us the payment reference. The acknowledgement confirms receipt of the donation; it is not an 80G certificate.",
-        od: "ଦାନ ସ୍ୱୀକୃତି ପତ୍ର ପାଇଁ ପେମେଣ୍ଟ ରେଫରେନ୍ସ ସହ ଆମକୁ ଇମେଲ କରନ୍ତୁ। ଏହା ଦାନ ପ୍ରାପ୍ତିକୁ ନିଶ୍ଚିତ କରେ; ଏହା 80G ପ୍ରମାଣପତ୍ର ନୁହେଁ।",
+        en: "To request a Donation Acknowledgement, email us your name, amount, payment date, transaction reference and intended cause. We issue it only after manually verifying that the Foundation bank account has received the payment. Scanning the QR or emailing a screenshot does not itself confirm receipt. The acknowledgement confirms receipt of the donation; it is not an 80G certificate.",
+        od: "ଦାନ ସ୍ୱୀକୃତି ପତ୍ର ପାଇଁ ଆପଣଙ୍କ ନାମ, ରାଶି, ପେମେଣ୍ଟ ତାରିଖ, ଲେନଦେନ ରେଫରେନ୍ସ ଓ ଉଦ୍ଦିଷ୍ଟ କାରଣ ଇମେଲ କରନ୍ତୁ। ଫାଉଣ୍ଡେସନର ବ୍ୟାଙ୍କ ଖାତାରେ ରାଶି ଜମା ହେବା ଯାଞ୍ଚ କରିବା ପରେ ମାତ୍ର ଏହା ଦିଆଯାଏ। କେବଳ QR ସ୍କାନ କରିବା ବା ସ୍କ୍ରିନସଟ ଇମେଲ କରିବା ଦାନ ପ୍ରାପ୍ତିର ନିଶ୍ଚିତତା ନୁହେଁ। ସ୍ୱୀକୃତି ପତ୍ର ଦାନ ପ୍ରାପ୍ତିକୁ ନିଶ୍ଚିତ କରେ; ଏହା 80G ପ୍ରମାଣପତ୍ର ନୁହେଁ।",
       },
     ],
   },

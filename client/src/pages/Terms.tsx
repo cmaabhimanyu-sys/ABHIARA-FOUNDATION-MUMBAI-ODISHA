@@ -45,8 +45,8 @@ const sections: TermsSection[] = [
     heading: { en: "Donations", od: "ଦାନ" },
     paragraphs: [
       {
-        en: "Donations are voluntary and website payments are one-time only. Donate only through our official website, the Foundation bank account or the authorised UPI QR on our donation page. We never ask supporters to transfer programme funds to a personal account.",
-        od: "ଦାନ ସ୍ୱେଚ୍ଛାକୃତ ଏବଂ ୱେବସାଇଟ ମାଧ୍ୟମରେ ପେମେଣ୍ଟ କେବଳ ଥରେ କରାଯାଏ। ଆମ ଅଧିକୃତ ୱେବସାଇଟ, ଫାଉଣ୍ଡେସନର ବ୍ୟାଙ୍କ ଖାତା ବା ଦାନ ପୃଷ୍ଠାର ଅଧିକୃତ UPI QR ମାଧ୍ୟମରେ ମାତ୍ର ଦାନ କରନ୍ତୁ। କାର୍ଯ୍ୟକ୍ରମ ପାଇଁ ଧନ ବ୍ୟକ୍ତିଗତ ଖାତାକୁ ପଠାଇବାକୁ ଆମେ କହୁ ନାହୁଁ।",
+        en: "Donations are voluntary. Donate using only the authorised HDFC QR and UPI ID on our donation page and verify ABHIARA FOUNDATION as the recipient in your banking app. Online checkout and automatic debits are not available on this website. Email your transaction reference and intended cause for manual bank verification and a Donation Acknowledgement. A website cause selection alone does not tag a QR payment. We never ask supporters to transfer programme funds to a personal account.",
+        od: "ଦାନ ସ୍ୱେଚ୍ଛାକୃତ। ଦାନ ପୃଷ୍ଠାର ଅଧିକୃତ HDFC QR ଓ UPI ID ମାତ୍ର ବ୍ୟବହାର କରି ଦାନ କରନ୍ତୁ ଏବଂ ନିଜ ବ୍ୟାଙ୍କିଙ୍ଗ ଆପ୍‌ରେ ପ୍ରାପ୍ତକର୍ତ୍ତା ABHIARA FOUNDATION ବୋଲି ଯାଞ୍ଚ କରନ୍ତୁ। ଏହି ୱେବସାଇଟରେ ଅନଲାଇନ ଚେକଆଉଟ ବା ସ୍ୱୟଂଚାଳିତ ରାଶି କଟିବା ବ୍ୟବସ୍ଥା ନାହିଁ। ବ୍ୟାଙ୍କରେ ରାଶି ଜମା ଯାଞ୍ଚ ଓ ଦାନ ସ୍ୱୀକୃତି ପତ୍ର ପାଇଁ ଲେନଦେନ ରେଫରେନ୍ସ ଓ ଉଦ୍ଦିଷ୍ଟ କାରଣ ଇମେଲ କରନ୍ତୁ। କେବଳ ୱେବସାଇଟରେ କାରଣ ବାଛିଲେ QR ପେମେଣ୍ଟ ସେହି କାରଣରେ ରେକର୍ଡ ହୁଏ ନାହିଁ। କାର୍ଯ୍ୟକ୍ରମର ଧନ ବ୍ୟକ୍ତିଗତ ଖାତାକୁ ପଠାଇବାକୁ ଆମେ କହୁ ନାହୁଁ।",
       },
       {
         en: "A donation for a specific cause is used only for verified needs and reasonable programme costs within that cause. General Fund donations may be used across approved Abhiara programmes and the necessary costs of that work. Choosing a cause does not promise support to a named person or case.",

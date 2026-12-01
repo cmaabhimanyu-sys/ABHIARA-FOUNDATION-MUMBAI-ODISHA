@@ -98,34 +98,34 @@ const FAQ_GROUPS: FaqGroup[] = [
         questionEn: "Where should I send a donation?",
         questionOd: "ମୁଁ ଦାନ କେଉଁଠି ପଠାଇବି?",
         answerEn:
-          "Use only the payment button, UPI QR code, or bank details shown on our official website. We do not use agents to collect donations, and a Foundation donation should never be sent to a person’s private account.",
+          "Use only the official HDFC QR and UPI ID shown on our donation page. Verify ABHIARA FOUNDATION as the recipient before payment. There is no online checkout on this website. Email your name, amount, date and transaction reference to info@abhiarafoundation.org for manual confirmation against the Foundation’s bank records. We do not use agents to collect donations, and a Foundation donation should never be sent to a person’s private account.",
         answerOd:
-          "ଆମର ଅଧିକୃତ ୱେବସାଇଟରେ ଥିବା ପେମେଣ୍ଟ ବଟନ, UPI QR କୋଡ କିମ୍ବା ବ୍ୟାଙ୍କ ବିବରଣୀ ମାତ୍ର ବ୍ୟବହାର କରନ୍ତୁ। ଆମେ ଦାନ ସଂଗ୍ରହ ପାଇଁ ଏଜେଣ୍ଟ ବ୍ୟବହାର କରୁନାହୁଁ ଏବଂ ଫାଉଣ୍ଡେସନର ଦାନ କୌଣସି ବ୍ୟକ୍ତିଙ୍କ ନିଜସ୍ୱ ଖାତାକୁ ପଠାଯିବା ଉଚିତ ନୁହେଁ।",
+          "ଆମ ଦାନ ପୃଷ୍ଠାରେ ଥିବା ଅଧିକୃତ HDFC QR ଓ UPI ID ମାତ୍ର ବ୍ୟବହାର କରନ୍ତୁ। ପେମେଣ୍ଟ ପୂର୍ବରୁ ପ୍ରାପ୍ତକର୍ତ୍ତା ABHIARA FOUNDATION ବୋଲି ଯାଞ୍ଚ କରନ୍ତୁ। ଏହି ୱେବସାଇଟରେ ଅନଲାଇନ ଚେକଆଉଟ ନାହିଁ। ନିଜ ନାମ, ରାଶି, ତାରିଖ ଓ ଲେଣଦେଣ ରେଫରେନ୍ସ info@abhiarafoundation.org କୁ ଇମେଲ କରନ୍ତୁ। ଫାଉଣ୍ଡେସନ ବ୍ୟାଙ୍କ ରେକର୍ଡ ସହ ନିଜେ ଯାଞ୍ଚ କରି ଦାନ ନିଶ୍ଚିତ କରିବ। ଆମେ ଦାନ ସଂଗ୍ରହ ପାଇଁ ଏଜେଣ୍ଟ ବ୍ୟବହାର କରୁନାହୁଁ ଏବଂ ଫାଉଣ୍ଡେସନର ଦାନ କୌଣସି ବ୍ୟକ୍ତିଙ୍କ ନିଜସ୍ୱ ଖାତାକୁ ପଠାଯିବା ଉଚିତ ନୁହେଁ।",
       },
       {
         questionEn: "Is automatic monthly donation available?",
         questionOd: "ସ୍ୱୟଂଚାଳିତ ମାସିକ ଦାନ ଉପଲବ୍ଧ କି?",
         answerEn:
-          "No. Automatic monthly debit is not active. Online payments on our donation page are one-time payments.",
+          "No. Automatic monthly debit is not active. Donations are made through the official QR and UPI ID, and each payment requires manual bank verification. There is no recurring payment setup or website checkout.",
         answerOd:
-          "ନା। ସ୍ୱୟଂଚାଳିତ ମାସିକ ଟଙ୍କା କଟିବା ସୁବିଧା ସକ୍ରିୟ ନୁହେଁ। ଆମ ଦାନ ପୃଷ୍ଠାର ଅନଲାଇନ ପେମେଣ୍ଟ ଏକକାଳୀନ ପେମେଣ୍ଟ।",
+          "ନା। ସ୍ୱୟଂଚାଳିତ ମାସିକ ଟଙ୍କା କଟିବା ସୁବିଧା ସକ୍ରିୟ ନୁହେଁ। ଅଧିକୃତ QR ଓ UPI ID ଦ୍ୱାରା ଦାନ କରାଯାଏ ଏବଂ ପ୍ରତ୍ୟେକ ପେମେଣ୍ଟ ବ୍ୟାଙ୍କ ରେକର୍ଡ ସହ ନିଜେ ଯାଞ୍ଚ କରାଯାଏ। ପୁନରାବୃତ୍ତ ପେମେଣ୍ଟ ବ୍ୟବସ୍ଥା ବା ୱେବସାଇଟ ଚେକଆଉଟ ନାହିଁ।",
       },
       {
         questionEn:
           "Can I request a Donation Acknowledgement, and is 80G available?",
         questionOd: "ମୁଁ ଦାନ ସ୍ୱୀକୃତି ପତ୍ର ମାଗିପାରିବି କି, ଏବଂ 80G ଉପଲବ୍ଧ କି?",
         answerEn:
-          "We can provide a Donation Acknowledgement. Our 80G approval is under process, so donations made now are not eligible for an 80G tax deduction.",
+          "After manually verifying receipt in the Foundation’s bank records, we can provide a Donation Acknowledgement on request. Email your payment reference to info@abhiarafoundation.org. A QR payment does not automatically generate a receipt. Our 80G approval is under process, so donations made now are not eligible for an 80G tax deduction.",
         answerOd:
-          "ଆମେ ଦାନ ସ୍ୱୀକୃତି ପତ୍ର ଦେଇପାରିବୁ। ଆମର 80G ଅନୁମୋଦନ ପ୍ରକ୍ରିୟାରେ ଅଛି, ତେଣୁ ବର୍ତ୍ତମାନ କରାଯାଇଥିବା ଦାନ 80G କର ରିହାତି ପାଇଁ ଯୋଗ୍ୟ ନୁହେଁ।",
+          "ଫାଉଣ୍ଡେସନର ବ୍ୟାଙ୍କ ରେକର୍ଡରେ ରାଶି ପ୍ରାପ୍ତି ନିଜେ ଯାଞ୍ଚ କରିବା ପରେ ଅନୁରୋଧରେ ଦାନ ସ୍ୱୀକୃତି ପତ୍ର ଦେଇପାରିବୁ। ପେମେଣ୍ଟ ରେଫରେନ୍ସ info@abhiarafoundation.org କୁ ଇମେଲ କରନ୍ତୁ। QR ପେମେଣ୍ଟରୁ ସ୍ୱୟଂଚାଳିତ ରସିଦ ତିଆରି ହୁଏ ନାହିଁ। ଆମର 80G ଅନୁମୋଦନ ପ୍ରକ୍ରିୟାରେ ଅଛି, ତେଣୁ ବର୍ତ୍ତମାନ କରାଯାଇଥିବା ଦାନ 80G କର ରିହାତି ପାଇଁ ଯୋଗ୍ୟ ନୁହେଁ।",
       },
       {
         questionEn: "Can I choose a programme for my donation?",
         questionOd: "ମୁଁ ମୋ ଦାନ ପାଇଁ ଏକ କାର୍ଯ୍ୟକ୍ରମ ବାଛିପାରିବି କି?",
         answerEn:
-          "Yes. Choose a cause shown on the donation page or the General Fund. A cause-specific donation stays with that cause for verified needs and reasonable programme costs. We will not move it to another cause without your consent. General Fund donations may support any approved programme.",
+          "Yes. Choose a cause shown on the donation page or the General Fund, and email your chosen cause with the payment reference to info@abhiarafoundation.org so it can be recorded during manual confirmation. Scanning the QR does not automatically record a cause selection. A cause-specific donation stays with that cause for verified needs and reasonable programme costs. We will not move it to another cause without your consent. General Fund donations may support any approved programme.",
         answerOd:
-          "ହଁ। ଦାନ ପୃଷ୍ଠାରେ ଥିବା ଏକ କାରଣ ବା ସାଧାରଣ ପାଣ୍ଠି ବାଛନ୍ତୁ। ନିର୍ଦ୍ଦିଷ୍ଟ କାରଣର ଦାନ ସେହି କାରଣର ଯାଞ୍ଚ ହୋଇଥିବା ଆବଶ୍ୟକତା ଓ ଯୁକ୍ତିସଙ୍ଗତ କାର୍ଯ୍ୟକ୍ରମ ଖର୍ଚ୍ଚ ପାଇଁ ରହିବ। ଆପଣଙ୍କ ସମ୍ମତି ବିନା ତାହା ଅନ୍ୟ କାରଣକୁ ସ୍ଥାନାନ୍ତର କରିବୁ ନାହିଁ। ସାଧାରଣ ପାଣ୍ଠିର ଦାନ ଯେକୌଣସି ଅନୁମୋଦିତ କାର୍ଯ୍ୟକ୍ରମକୁ ସହାୟତା କରିପାରେ।",
+          "ହଁ। ଦାନ ପୃଷ୍ଠାରେ ଥିବା ଏକ କାରଣ ବା ସାଧାରଣ ପାଣ୍ଠି ବାଛନ୍ତୁ। ନିଜେ ଯାଞ୍ଚ କରି ଦାନ ନିଶ୍ଚିତ କରିବା ସମୟରେ କାରଣ ରେକର୍ଡ କରିବା ପାଇଁ ପସନ୍ଦର କାରଣ ଓ ପେମେଣ୍ଟ ରେଫରେନ୍ସ info@abhiarafoundation.org କୁ ଇମେଲ କରନ୍ତୁ। QR ସ୍କାନ କଲେ କାରଣ ଚୟନ ସ୍ୱୟଂଚାଳିତ ଭାବେ ରେକର୍ଡ ହୁଏ ନାହିଁ। ନିର୍ଦ୍ଦିଷ୍ଟ କାରଣର ଦାନ ସେହି କାରଣର ଯାଞ୍ଚ ହୋଇଥିବା ଆବଶ୍ୟକତା ଓ ଯୁକ୍ତିସଙ୍ଗତ କାର୍ଯ୍ୟକ୍ରମ ଖର୍ଚ୍ଚ ପାଇଁ ରହିବ। ଆପଣଙ୍କ ସମ୍ମତି ବିନା ତାହା ଅନ୍ୟ କାରଣକୁ ସ୍ଥାନାନ୍ତର କରିବୁ ନାହିଁ। ସାଧାରଣ ପାଣ୍ଠିର ଦାନ ଯେକୌଣସି ଅନୁମୋଦିତ କାର୍ଯ୍ୟକ୍ରମକୁ ସହାୟତା କରିପାରେ।",
       },
       {
         questionEn: "How does Abhiara protect people’s privacy?",

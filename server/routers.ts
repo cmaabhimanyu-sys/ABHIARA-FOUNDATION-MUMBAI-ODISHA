@@ -9,6 +9,7 @@ import { notifyOwner } from "./_core/notification.js";
 import { cmsRouter } from "./cms-router.js";
 import { paymentOrderMatches, verifyRazorpayPaymentSignature } from "./paymentSecurity.js";
 import { sdk } from "./_core/sdk.js";
+import { onlineCheckoutProcedure } from "./onlineCheckout.js";
 import { z } from "zod";
 import { DONATION_CAUSE_LABELS, DONATION_CAUSE_VALUES } from "../shared/donationCauses.js";
 
@@ -174,7 +175,7 @@ export const appRouter = router({
       const uniqueEmails = new Set(donations.map((d: any) => d.donorEmail));
       return { totalAmount, totalDonors: uniqueEmails.size, totalDonations: donations.length };
     }),
-    createOrder: publicProcedure
+    createOrder: onlineCheckoutProcedure
       .input(
         z.object({
           amount: z.number().min(100, "Minimum donation is ₹100"),
@@ -306,7 +307,7 @@ export const appRouter = router({
     list: adminProcedure.query(async () => {
       return getMemorialDonations();
     }),
-    createOrder: publicProcedure
+    createOrder: onlineCheckoutProcedure
       .input(z.object({
         donorName: z.string().min(1),
         donorEmail: z.string().email(),
@@ -386,7 +387,7 @@ export const appRouter = router({
     list: adminProcedure.query(async () => {
       return getOccasionDonations();
     }),
-    createOrder: publicProcedure
+    createOrder: onlineCheckoutProcedure
       .input(z.object({
         donorName: z.string().min(1),
         donorEmail: z.string().email(),

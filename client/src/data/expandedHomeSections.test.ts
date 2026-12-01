@@ -123,7 +123,7 @@ describe("expanded homepage discovery and general giving", () => {
     );
     expect(donate).toContain("It will not be moved to another cause.");
     expect(donate).toContain(
-      "Otherwise it is recorded as a General Fund donation."
+      "Include your chosen cause when sending your reference, so we can record any restriction correctly."
     );
   });
 });

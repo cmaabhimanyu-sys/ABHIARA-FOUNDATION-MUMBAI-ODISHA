@@ -41,19 +41,31 @@ describe("donation acknowledgement integrity", () => {
   it("keeps the accurate acknowledgement and pending 80G disclosure", () => {
     const donate = read("client/src/pages/Donate.tsx");
     expect(donate).toContain("Donation Acknowledgement");
-    expect(donate).toContain("80G approval is under process");
+    expect(donate).toContain("12AB and 80G applications are pending");
     expect(donate).toContain("not eligible for an 80G tax deduction");
   });
 
-  it("uses the approved neutral UPI QR without public payment provider branding", () => {
+  it("uses the owner's approved HDFC Blob QR and retires old checkout and QR assets", () => {
     const donate = read("client/src/pages/Donate.tsx");
     const registry = read("client/public/images/images.json");
+    const payment = read("shared/donationPayment.ts");
+    const index = read("client/index.html");
 
-    expect(donate).toContain("/images/donate-upi-qr.jpeg");
-    expect(registry).toContain('"file": "donate-upi-qr.jpeg"');
+    expect(donate).toContain("DONATION_PAYMENT.qrImageUrl");
+    expect(payment).toContain(
+      "public.blob.vercel-storage.com/abhiara-images/general/"
+    );
+    expect(payment).toContain(
+      "651cc437175c137deece396bd4178bd12f472671e971e4752005ea8024c8ddbb"
+    );
+    expect(`${donate}\n${registry}`).not.toContain("donate-upi-qr.jpeg");
     expect(`${donate}\n${registry}`).not.toContain("donate-qr-code.jpeg");
-    expect(donate).not.toContain("received through Razorpay");
-    expect(registry).not.toContain("SmartHub Vyapar");
+    expect(index).not.toContain("checkout.razorpay.com");
+    for (const path of publicDonationFiles.slice(1, 4)) {
+      expect(read(path)).not.toMatch(
+        /new window\.Razorpay|createOrder\.useMutation|verifyPayment\.useMutation/
+      );
+    }
   });
 
   it("retires the inactive donor dashboard and its fake access-link API", () => {

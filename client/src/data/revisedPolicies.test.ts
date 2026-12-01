@@ -49,7 +49,13 @@ describe("owner-revised donation and website policies", () => {
     ]) {
       expect(donation).toContain(phrase);
     }
-    expect(donation).toContain("one-time only");
+    expect(donation).toContain(
+      "does not offer online checkout or set up automatic debits"
+    );
+    expect(donation).toContain("only after manually verifying");
+    expect(donation).toContain(
+      "cause selection alone does not tag a QR payment"
+    );
     expect(donation).toContain(
       "We do not accept foreign contributions at present"
     );

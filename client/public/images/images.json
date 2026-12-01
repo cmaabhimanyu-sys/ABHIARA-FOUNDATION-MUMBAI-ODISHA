@@ -448,13 +448,6 @@
       "location": "Kankili, Parjang, Dhenkanal, Odisha"
     },
     {
-      "file": "donate-upi-qr.jpeg",
-      "category": "donate",
-      "slot": "donate-qr",
-      "alt": "Abhiara Foundation UPI QR code. Scan with any UPI app",
-      "caption": "Scan with any UPI app to donate to Abhiara Foundation"
-    },
-    {
       "file": "shiksha-sathi-logo.png",
       "category": "brand",
       "slot": "shiksha-sathi-logo",

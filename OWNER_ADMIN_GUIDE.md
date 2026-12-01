@@ -215,9 +215,13 @@ Published profiles appear at:
 
 ### 8. Successful Donations
 
-This is a read-only payment record.
+This is a read-only record of existing verified online payments. Existing successful donation records are preserved; removing checkout does not delete or rewrite them.
 
 It shows only completed payments that have a verified payment ID. There is no button to create a donation manually, so test or fake donation records cannot be added through the dashboard.
+
+**Donations use only the approved QR and UPI ID, without website checkout:** the owner-supplied HDFC payment QR is stored in Vercel Blob under `abhiara-images/general/` and displayed at **https://www.abhiarafoundation.org/donate#donation-qr**. There is no new online checkout. Memorial and occasion pages link to this same QR rather than opening a separate payment form. Changes to the QR remain protected and must be handled by the authorised maintainer.
+
+**Verify every QR/UPI payment manually:** ask the donor to email their name, amount, date, transaction reference and chosen cause to **info@abhiarafoundation.org**. Check the actual credit in the Foundation's bank records; a screenshot or donor email alone is not proof of receipt. Record the confirmed payment and donor's cause restriction in the Foundation's private accounting records. Do not move a cause-specific donation to another cause without donor consent. QR payments do **not** automatically sync into Successful Donations, create a verified website donation record, issue a receipt, send an e-card or schedule a reminder. Confirm the donation and provide a Donation Acknowledgement on request only after manual bank verification. 80G approval remains pending, donations are not currently eligible for an 80G tax deduction, and foreign contributions are not accepted.
 
 For refund requests, use the published **Donation and Refund Policy**. Check the payment reference against the actual payment record and reply from the official Foundation email. The published target is to acknowledge within **3 working days** and communicate a decision within **10 working days after sufficient verification information is received**. Review later requests too, especially duplicates and unauthorised payments. A verified duplicate or Foundation error is refundable. Ordinarily refund to the original payment method; do not deduct payment charges for a verified duplicate or Foundation error. Never request a card PIN, password or one-time password. A Donation Acknowledgement is not an 80G certificate. Admin's Successful Donations view is read-only and does not issue refunds.
 
