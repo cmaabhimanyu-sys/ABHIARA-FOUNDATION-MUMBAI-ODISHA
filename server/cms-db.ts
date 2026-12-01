@@ -1,5 +1,6 @@
 import { eq, desc, asc, max } from "drizzle-orm";
 import { getDb } from "./db.js";
+import { isWithdrawnPublicPhoto } from "../shared/withdrawnPublicPhotos.js";
 import {
   activities,
   InsertActivity,
@@ -85,7 +86,8 @@ export async function getGalleryPhotos(publishedOnly = false) {
       desc(galleryPhotos.createdAt)
     );
   if (publishedOnly) {
-    return query.where(eq(galleryPhotos.isPublished, true));
+    const photos = await query.where(eq(galleryPhotos.isPublished, true));
+    return photos.filter(photo => !isWithdrawnPublicPhoto(photo.imageUrl));
   }
   return query;
 }
