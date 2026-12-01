@@ -7,9 +7,17 @@ import AnimatedSection from "@/components/AnimatedSection";
 import SEO from "@/components/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { FOUNDER_STORY } from "@/data/restoredPublicContent";
+import { resolveFounderPortrait } from "@/data/founderPortrait";
+import { trpc } from "@/lib/trpc";
 
 export default function OurStory() {
   const { t } = useLanguage();
+  const {
+    data: people,
+    isError,
+    isPending,
+  } = trpc.cms.leadership.listPublished.useQuery(undefined, { retry: false });
+  const founderPortrait = resolveFounderPortrait(people, isError);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -39,8 +47,10 @@ export default function OurStory() {
                 "radial-gradient(circle at 18% 25%, #F5A623 0, transparent 30%), radial-gradient(circle at 82% 70%, #7A4B12 0, transparent 28%)",
             }}
           />
-          <div className="container relative z-10 max-w-5xl">
-            <AnimatedSection>
+          <div className="container relative z-10 grid max-w-6xl items-center gap-10 lg:grid-cols-[1.35fr_0.85fr] lg:gap-16">
+            <AnimatedSection
+              className={founderPortrait || isPending ? "" : "lg:col-span-2"}
+            >
               <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#F5A623]">
                 {t(FOUNDER_STORY.eyebrow.en, FOUNDER_STORY.eyebrow.od)}
               </p>
@@ -54,6 +64,42 @@ export default function OurStory() {
                 )}
               </p>
             </AnimatedSection>
+            {(founderPortrait || isPending) && (
+              <AnimatedSection>
+                <figure
+                  id="founder-portrait"
+                  className="mx-auto w-full max-w-[360px] overflow-hidden rounded-lg border border-white/15 bg-[#1C1A18] shadow-2xl"
+                  aria-busy={isPending}
+                >
+                  <div className="aspect-[4/5] bg-[#251B1C]">
+                    {founderPortrait ? (
+                      <img
+                        src={founderPortrait}
+                        alt={t(
+                          "Abhimanyu Mallik, Founder and Director of Abhiara Foundation",
+                          "ଅଭିଆରା ଫାଉଣ୍ଡେସନର ପ୍ରତିଷ୍ଠାତା ଓ ନିର୍ଦ୍ଦେଶକ ଅଭିମନ୍ୟୁ ମଲ୍ଲିକ"
+                        )}
+                        width={800}
+                        height={1000}
+                        fetchPriority="high"
+                        decoding="async"
+                        className="h-full w-full object-contain object-center"
+                      />
+                    ) : (
+                      <div className="h-full w-full bg-white/5" />
+                    )}
+                  </div>
+                  <figcaption className="border-t border-white/10 px-5 py-4 text-center">
+                    <p className="font-serif text-xl font-bold text-white">
+                      {t("Abhimanyu Mallik", "ଅଭିମନ୍ୟୁ ମଲ୍ଲିକ")}
+                    </p>
+                    <p className="mt-1 font-sans text-sm text-[#F5C77E]">
+                      {t("Founder & Director", "ପ୍ରତିଷ୍ଠାତା ଓ ନିର୍ଦ୍ଦେଶକ")}
+                    </p>
+                  </figcaption>
+                </figure>
+              </AnimatedSection>
+            )}
           </div>
         </section>
 
